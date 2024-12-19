@@ -1,3 +1,3 @@
-Welcome to the Hope-Restored-Community-Information-Module wiki!
+# Welcome to the Hope-Restored-Community-Information-Module wiki!
 
-Some discussion is recorded here
+Discussion of functionality is recorded here!
